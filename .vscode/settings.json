@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "*.tcc": "cpp",
+        "compare": "cpp",
+        "optional": "cpp",
+        "future": "cpp",
+        "memory": "cpp",
+        "numeric": "cpp",
+        "cmath": "cpp",
+        "atomic": "cpp",
+        "sstream": "cpp",
+        "deque": "cpp",
+        "filesystem": "cpp",
+        "iterator": "cpp"
+    }
+}
